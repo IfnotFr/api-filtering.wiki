@@ -1,6 +1,6 @@
 The client side is built around a Builder similar (but lighter) to the Laravel Query Builder. This builder can be used to create a http query string matching the Api Filtering specifications.
 
-# Usage
+# Usage (example)
 
 ```php
 $builder = new Ifnot\ApiFiltering\Query\Builder();
